@@ -1,0 +1,9 @@
+django
+psycopg2-binary
+django-cors-headers
+djangorestframework
+djangorestframework-simplejwt
+dj-database-url
+gunicorn
+python-dotenv
+whitenoise
